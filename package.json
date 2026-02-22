@@ -1,0 +1,38 @@
+{
+  "name": "kror",
+  "version": "0.5.0",
+  "description": "CLI tool that generates production-ready SwiftUI apps from plain-English prompts",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "kror": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "ios",
+    "swiftui",
+    "codegen",
+    "cli",
+    "xcode"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0",
+    "dotenv": "^17.3.1",
+    "openai": "^6.22.0",
+    "ora": "^8.2.0",
+    "supabase": "^2.76.12"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.7.0",
+    "vitest": "^4.0.18"
+  }
+}

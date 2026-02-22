@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "skills": {
+    "ios-simulator-skill": {
+      "source": "conorluddy/ios-simulator-skill",
+      "sourceType": "github",
+      "computedHash": "ea44d356cfe8d2decad38acb31fcc75e46029cd1a1d7d5da2eb848dd435359f9"
+    },
+    "swiftui-expert-skill": {
+      "source": "avdlee/swiftui-agent-skill",
+      "sourceType": "github",
+      "computedHash": "2266f713890104352fe8eca44fc546c096e3459cc25e7e21bc57514f57d2e5a4"
+    }
+  }
+}
